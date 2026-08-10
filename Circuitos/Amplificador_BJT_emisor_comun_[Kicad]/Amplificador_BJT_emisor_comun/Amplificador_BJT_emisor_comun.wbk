@@ -5,7 +5,7 @@
     {
       "analysis": "AC",
       "commands": [
-        ".ac dec 10 10 100Meg",
+        ".ac dec 10 1 100Meg",
         ".kicad adjustpaths",
         ".save all",
         ".probe alli",
@@ -28,23 +28,19 @@
         },
         {
           "color": "rgb(27, 19, 228)",
-          "cursor1": {
-            "position": 17.69600996184237,
-            "x_format": "3~Hz",
-            "y_format": "3~dB"
-          },
-          "cursor2": {
-            "position": 18045708.49717964,
-            "x_format": "3~Hz",
-            "y_format": "3~dB"
-          },
-          "cursorD": {
-            "x_format": "3~Hz",
-            "y_format": "3~dB"
-          },
           "signal": "V(/Vout) (ganancia)",
           "trace_type": 521
         }
+      ]
+    },
+    {
+      "analysis": "OP",
+      "commands": [
+        ".op",
+        ".kicad adjustpaths",
+        ".save all",
+        ".probe alli",
+        ".probe allp"
       ]
     }
   ],
